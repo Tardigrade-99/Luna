@@ -1,0 +1,9 @@
+Package               Version
+--------------------- ----------
+basedpyright          1.40.3
+cryptography          51.0.1
+platformdirs          4.16.0
+PySide6               6.12.1
+pytest                9.2.0
+ruff                  0.17.8
+sqlcipher3            0.7.0

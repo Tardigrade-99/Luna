@@ -1,0 +1,23 @@
+# data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+salt.bin
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# build output
+build/
+dist/
+*.spec
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
