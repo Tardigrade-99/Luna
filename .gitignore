@@ -1,23 +1,62 @@
-# data
-*.db
-*.db-wal
-*.db-shm
-*.sqlite3
-salt.bin
 
-# python
-__pycache__/
-*.py[cod]
-.venv/
-*.egg-info/
-.pytest_cache/
+# Dart / Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
 
-# build output
-build/
-dist/
-*.spec
+# Symbolication
+app.*.symbols
+app.*.map.json
 
-# editors / os
-.vscode/
+# IDE
+*.iml
+*.ipr
+*.iws
 .idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+
+# OS noise
 .DS_Store
+*.swp
+*.log
+.history
+
+# Android — local paths & signing secrets
+android/local.properties
+android/.gradle/
+android/captures/
+android/key.properties
+*.jks
+*.keystore
+!debug.keystore
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS / macOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+ios/Runner/GeneratedPluginRegistrant.*
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+macos/Pods/
+
+# Env files
+.env
+.env.*
